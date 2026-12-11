@@ -13,7 +13,7 @@ timezone: Asia/Shanghai
 # URL
 ## If your site is deployed to GitHub Pages on a user site (username.github.io),
 ## set url to 'https://username.github.io' and root to '/'.
-url: https://hsmamw.github.io
+url: https://amwhsm.github.io
 root: /
 permalink: :year/:month/:day/:title/
 permalink_defaults:

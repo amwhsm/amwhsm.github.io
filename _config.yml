@@ -2,11 +2,11 @@
 ## Docs: https://hexo.io/docs/configuration.html
 
 # Site
-title: 我的博客
+title: AMW's Blog
 subtitle: ''
 description: '记录技术、生活与思考的个人博客'
 keywords:
-author: MyBlog
+author: AMW
 language: zh-CN
 timezone: Asia/Shanghai
 

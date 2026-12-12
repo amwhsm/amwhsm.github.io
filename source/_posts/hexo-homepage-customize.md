@@ -1,5 +1,5 @@
 ---
-title: Hexo 博客主页自定义指南（Fluid 主题）
+title: Hexo 博客主页自定义指南
 date: 2026-12-11 10:30:00
 tags:
   - hexo

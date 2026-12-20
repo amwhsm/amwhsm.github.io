@@ -28,6 +28,11 @@ about:
   title: '关于'
   subtitle: '关于'
 
+resume:
+  menu: '简历'
+  title: '简历'
+  subtitle: '简历'
+
 links:
   menu: '友链'
   title: '友链'
